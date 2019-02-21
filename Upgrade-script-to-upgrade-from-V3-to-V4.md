@@ -4,6 +4,8 @@ When you have a big project it can be annoying to fix the BC break in V4:
 [BC BREAK] changed template name generation from camelCase to under_score for both files and directories
 ```
 
+With these 2 node scripts you can automate it a bit:
+
 ```js
 // rename.js
 /*jshint node:true*/
